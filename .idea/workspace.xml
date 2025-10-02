@@ -4,20 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4bb530b7-d76f-49ef-aeb4-4dd099f4a989" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/reviewUpdate.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/alter.py" beforeDir="false" afterPath="$PROJECT_DIR$/alter.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/controller/orderController.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/controller/orderController.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/controller/reviewController.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/controller/reviewController.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/dto/order_dto.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/dto/order_dto.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/dto/review_dto.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/dto/review_dto.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/models/order.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/order.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/models/product.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/product.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/models/review.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/review.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/models/user.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/user.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ecom.db" beforeDir="false" afterPath="$PROJECT_DIR$/ecom.db" afterDir="false" />
-    </list>
+    <list default="true" id="4bb530b7-d76f-49ef-aeb4-4dd099f4a989" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
